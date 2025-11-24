@@ -1,0 +1,9 @@
+/home/arm/gui_ws/build/vizanti_msgs/rosidl_adapter/vizanti_msgs:srv/GetNodeParameters.idl
+/home/arm/gui_ws/build/vizanti_msgs/rosidl_adapter/vizanti_msgs:srv/SetNodeParameter.idl
+/home/arm/gui_ws/build/vizanti_msgs/rosidl_adapter/vizanti_msgs:srv/SaveMap.idl
+/home/arm/gui_ws/build/vizanti_msgs/rosidl_adapter/vizanti_msgs:srv/LoadMap.idl
+/home/arm/gui_ws/build/vizanti_msgs/rosidl_adapter/vizanti_msgs:srv/RecordRosbag.idl
+/home/arm/gui_ws/build/vizanti_msgs/rosidl_adapter/vizanti_msgs:srv/ManageNode.idl
+/home/arm/gui_ws/build/vizanti_msgs/rosidl_adapter/vizanti_msgs:srv/ListPackages.idl
+/home/arm/gui_ws/build/vizanti_msgs/rosidl_adapter/vizanti_msgs:srv/ListExecutables.idl
+/home/arm/gui_ws/build/vizanti_msgs/rosidl_adapter/vizanti_msgs:srv/ListLifecycles.idl

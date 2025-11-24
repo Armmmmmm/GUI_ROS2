@@ -1,0 +1,9 @@
+/home/arm/gui_ws/build/vizanti_demos/CMakeFiles/uninstall.dir
+/home/arm/gui_ws/build/vizanti_demos/CMakeFiles/vizanti_demos_uninstall.dir
+/home/arm/gui_ws/build/vizanti_demos/CMakeFiles/test.dir
+/home/arm/gui_ws/build/vizanti_demos/CMakeFiles/edit_cache.dir
+/home/arm/gui_ws/build/vizanti_demos/CMakeFiles/rebuild_cache.dir
+/home/arm/gui_ws/build/vizanti_demos/CMakeFiles/list_install_components.dir
+/home/arm/gui_ws/build/vizanti_demos/CMakeFiles/install.dir
+/home/arm/gui_ws/build/vizanti_demos/CMakeFiles/install/local.dir
+/home/arm/gui_ws/build/vizanti_demos/CMakeFiles/install/strip.dir

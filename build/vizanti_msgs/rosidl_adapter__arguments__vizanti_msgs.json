@@ -1,0 +1,14 @@
+{
+  "package_name": "vizanti_msgs",
+  "non_idl_tuples": [
+    "/home/arm/gui_ws/src/vizanti/vizanti_msgs:srv/GetNodeParameters.srv",
+    "/home/arm/gui_ws/src/vizanti/vizanti_msgs:srv/SetNodeParameter.srv",
+    "/home/arm/gui_ws/src/vizanti/vizanti_msgs:srv/SaveMap.srv",
+    "/home/arm/gui_ws/src/vizanti/vizanti_msgs:srv/LoadMap.srv",
+    "/home/arm/gui_ws/src/vizanti/vizanti_msgs:srv/RecordRosbag.srv",
+    "/home/arm/gui_ws/src/vizanti/vizanti_msgs:srv/ManageNode.srv",
+    "/home/arm/gui_ws/src/vizanti/vizanti_msgs:srv/ListPackages.srv",
+    "/home/arm/gui_ws/src/vizanti/vizanti_msgs:srv/ListExecutables.srv",
+    "/home/arm/gui_ws/src/vizanti/vizanti_msgs:srv/ListLifecycles.srv"
+  ]
+}

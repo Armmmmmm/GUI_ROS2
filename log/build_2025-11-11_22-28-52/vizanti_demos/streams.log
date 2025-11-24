@@ -1,0 +1,33 @@
+[0.007s] Invoking command in '/home/arm/gui_ws/build/vizanti_demos': CMAKE_PREFIX_PATH=/home/arm/gui_ws/install/vizanti_msgs:/home/arm/gui_ws/install/vizanti:/home/arm/gui_ws/install/vizanti_server:/home/arm/gui_ws/install/vizanti_demos:/home/arm/gui_ws/install/vizanti_cpp:/home/arm/microros_ws/install/micro_ros_setup:/home/arm/microros_ws/install/micro_ros_agent:/home/arm/microros_ws/install/micro_ros_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/arm/gui_ws/install/vizanti_msgs/lib:/home/arm/microros_ws/install/micro_ros_agent/lib:/home/arm/microros_ws/install/micro_ros_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake --build /home/arm/gui_ws/build/vizanti_demos -- -j12 -l12
+[0.044s] Invoked command in '/home/arm/gui_ws/build/vizanti_demos' returned '0': CMAKE_PREFIX_PATH=/home/arm/gui_ws/install/vizanti_msgs:/home/arm/gui_ws/install/vizanti:/home/arm/gui_ws/install/vizanti_server:/home/arm/gui_ws/install/vizanti_demos:/home/arm/gui_ws/install/vizanti_cpp:/home/arm/microros_ws/install/micro_ros_setup:/home/arm/microros_ws/install/micro_ros_agent:/home/arm/microros_ws/install/micro_ros_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/arm/gui_ws/install/vizanti_msgs/lib:/home/arm/microros_ws/install/micro_ros_agent/lib:/home/arm/microros_ws/install/micro_ros_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake --build /home/arm/gui_ws/build/vizanti_demos -- -j12 -l12
+[0.049s] Invoking command in '/home/arm/gui_ws/build/vizanti_demos': CMAKE_PREFIX_PATH=/home/arm/gui_ws/install/vizanti_msgs:/home/arm/gui_ws/install/vizanti:/home/arm/gui_ws/install/vizanti_server:/home/arm/gui_ws/install/vizanti_demos:/home/arm/gui_ws/install/vizanti_cpp:/home/arm/microros_ws/install/micro_ros_setup:/home/arm/microros_ws/install/micro_ros_agent:/home/arm/microros_ws/install/micro_ros_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/arm/gui_ws/install/vizanti_msgs/lib:/home/arm/microros_ws/install/micro_ros_agent/lib:/home/arm/microros_ws/install/micro_ros_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake --install /home/arm/gui_ws/build/vizanti_demos
+[0.049s] -- Install configuration: ""
+[0.049s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/share/vizanti_demos//launch
+[0.049s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/share/vizanti_demos//launch/test.launch.py
+[0.049s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/share/vizanti_demos//assets
+[0.049s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/share/vizanti_demos//assets/test_heightmap.png
+[0.049s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/lib/vizanti_demos/particle_cloud_to_pose_array.py
+[0.049s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/lib/vizanti_demos/path_to_nav2poses.py
+[0.049s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/lib/vizanti_demos/test_occupancy_grid.py
+[0.049s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/lib/vizanti_demos/test_grid_cells.py
+[0.049s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/lib/vizanti_demos/test_marker_array.py
+[0.049s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/lib/vizanti_demos/test_tf.py
+[0.050s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/lib/vizanti_demos/test_button.py
+[0.050s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/lib/vizanti_demos/test_parameters.py
+[0.050s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/lib/vizanti_demos/waypoints_to_simple_goals.py
+[0.050s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/share/ament_index/resource_index/package_run_dependencies/vizanti_demos
+[0.050s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/share/ament_index/resource_index/parent_prefix_path/vizanti_demos
+[0.050s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/share/vizanti_demos/environment/ament_prefix_path.sh
+[0.050s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/share/vizanti_demos/environment/ament_prefix_path.dsv
+[0.050s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/share/vizanti_demos/environment/path.sh
+[0.050s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/share/vizanti_demos/environment/path.dsv
+[0.050s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/share/vizanti_demos/local_setup.bash
+[0.050s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/share/vizanti_demos/local_setup.sh
+[0.050s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/share/vizanti_demos/local_setup.zsh
+[0.050s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/share/vizanti_demos/local_setup.dsv
+[0.050s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/share/vizanti_demos/package.dsv
+[0.050s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/share/ament_index/resource_index/packages/vizanti_demos
+[0.050s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/share/vizanti_demos/cmake/vizanti_demosConfig.cmake
+[0.050s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/share/vizanti_demos/cmake/vizanti_demosConfig-version.cmake
+[0.050s] -- Up-to-date: /home/arm/gui_ws/install/vizanti_demos/share/vizanti_demos/package.xml
+[0.061s] Invoked command in '/home/arm/gui_ws/build/vizanti_demos' returned '0': CMAKE_PREFIX_PATH=/home/arm/gui_ws/install/vizanti_msgs:/home/arm/gui_ws/install/vizanti:/home/arm/gui_ws/install/vizanti_server:/home/arm/gui_ws/install/vizanti_demos:/home/arm/gui_ws/install/vizanti_cpp:/home/arm/microros_ws/install/micro_ros_setup:/home/arm/microros_ws/install/micro_ros_agent:/home/arm/microros_ws/install/micro_ros_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/arm/gui_ws/install/vizanti_msgs/lib:/home/arm/microros_ws/install/micro_ros_agent/lib:/home/arm/microros_ws/install/micro_ros_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake --install /home/arm/gui_ws/build/vizanti_demos

@@ -1,0 +1,7 @@
+/home/arm/gui_ws/build/vizanti/CMakeFiles/uninstall.dir
+/home/arm/gui_ws/build/vizanti/CMakeFiles/vizanti_uninstall.dir
+/home/arm/gui_ws/build/vizanti/CMakeFiles/edit_cache.dir
+/home/arm/gui_ws/build/vizanti/CMakeFiles/rebuild_cache.dir
+/home/arm/gui_ws/build/vizanti/CMakeFiles/list_install_components.dir
+/home/arm/gui_ws/build/vizanti/CMakeFiles/install.dir
+/home/arm/gui_ws/build/vizanti/CMakeFiles/install/local.dir

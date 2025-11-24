@@ -1,0 +1,6 @@
+Invoking command in '/home/arm/gui_ws/build/vizanti_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/arm/gui_ws/src/vizanti/vizanti_cpp -DCMAKE_INSTALL_PREFIX=/home/arm/gui_ws/install/vizanti_cpp
+Invoked command in '/home/arm/gui_ws/build/vizanti_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/arm/gui_ws/src/vizanti/vizanti_cpp -DCMAKE_INSTALL_PREFIX=/home/arm/gui_ws/install/vizanti_cpp
+Invoking command in '/home/arm/gui_ws/build/vizanti_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arm/gui_ws/build/vizanti_cpp -- -j12 -l12
+Invoked command in '/home/arm/gui_ws/build/vizanti_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arm/gui_ws/build/vizanti_cpp -- -j12 -l12
+Invoking command in '/home/arm/gui_ws/build/vizanti_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arm/gui_ws/build/vizanti_cpp
+Invoked command in '/home/arm/gui_ws/build/vizanti_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arm/gui_ws/build/vizanti_cpp
